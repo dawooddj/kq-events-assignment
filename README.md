@@ -21,18 +21,7 @@ Built and tested on WordPress 7.2 and PHP 8.4. There is no build step.
 5. Go to **Settings > Reading**, choose **A static page** and set the homepage to **Home**.
 6. Go to **Settings > Permalinks**, choose **Post name** and save.
 
-The import will report that the images failed, because they were stored on my local site. The site works without them. To add them, set these files from `sample-images` as featured images:
-
-| File | Use it for |
-|---|---|
-| `events-hero.jpg` | Events page |
-| `event-1.jpg` | Website Security Basics |
-| `event-2.jpg` | Design for Everyone |
-| `event-3.jpg` | Northfield Open Day |
-| `event-4.jpg` | Content Writing Workshop |
-| `event-5.jpg` | Mobile First Evening |
-| `event-6.jpg` | Summer Meetup |
-| `event-7.jpg` | Autumn Planning Day (past event) |
+When importing, tick **Download and import file attachments**. The image links in the export point to the `sample-images` folder in this repository, so WordPress can download them. This is the only change I made to the exported file. If an image does not arrive, set it from `sample-images` as the featured image.
 
 ## Choices
 
