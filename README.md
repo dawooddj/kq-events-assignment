@@ -42,7 +42,7 @@ When importing, tick **Download and import file attachments**. The image links i
 
 ## Time spent
 
-TODO: X hours
+About 3 hours, including testing.
 
 ## Tools and outside code
 
